@@ -1,4 +1,4 @@
-# 🤖 Multi-Agent Research Assistant
+#  Multi-Agent Research Assistant
 
 A multi-agent research pipeline built with **LangGraph**. Given a query, specialized agents collaborate to search the web, verify facts, and produce a structured report.
 
